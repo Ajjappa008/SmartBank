@@ -1,0 +1,18 @@
+$kind: http-request
+name: ""
+url: http://localhost:8080/api/auth/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"fullName\": \"Priya Sharma\",\r
+
+    \  \"email\": \"priya@gmail.com\",\r
+
+    \  \"phone\": \"9876543210\",\r
+
+    \  \"password\": \"Priya@123\"\r
+
+    }"
+order: 1000
